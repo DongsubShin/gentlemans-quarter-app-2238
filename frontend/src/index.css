@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #ED1C24;
+  --secondary: #1A1A1A;
+  --heading: #111827;
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-heading: var(--heading);
+}
+
+body {
+  @apply font-sans text-gray-900 antialiased;
+}
+
+.logo-text {
+  @apply text-2xl font-bold tracking-tighter text-heading;
+}

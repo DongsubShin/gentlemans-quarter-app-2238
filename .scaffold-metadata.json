@@ -1,0 +1,22 @@
+{
+  "projectId": "a40b9d0f",
+  "appName": "gentlemans-quarter-app",
+  "businessName": "The Gentleman's Quarter",
+  "features": [
+    "booking",
+    "walk-in-queue",
+    "client-crm",
+    "sms-reminders",
+    "loyalty",
+    "analytics-full",
+    "payments"
+  ],
+  "businessInfo": {
+    "name": "The Gentleman's Quarter",
+    "barber_count": 3,
+    "booking_system": "walk-ins + direct text",
+    "phone": ""
+  },
+  "generatedDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/gentlemans-quarter-app-98e1e7aa",
+  "createdAt": "2026-03-10T06:56:43.984Z"
+}
